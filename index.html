@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Imagine</title>
+
+
+    <meta name="title" content="Trrr skibidi dop dop yes yes">
+    <meta name="description" content="Trrr skibidi dop dop yes yes">
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/l.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/l.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <!-- CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@300;800&amp;family=MedievalSharp&amp;display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        .home_v4_fire_fly_bg {
+            position: fixed;
+            z-index: 0;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<!-- fireflies -->
+
+
+<!-- fireflies
+ -->
+
+<body>
+
+
+    <!-- intro 
+    <div class="intro flex-column" style="display: flex;">
+        <img class="mb-5" src="images/welcome.png" alt="diamonds" width="300">
+        <button class="goto button-second">Meet Skibidi</button>
+    </div>
+	-->
+
+
+
+
+    <div id="main" class="container-fluid">
+        <canvas id="canvas" class="home_v4_fire_fly_bg"></canvas> <!-- fireflies -->
+        <!-- navbar -->
+        <header class="cd-header">
+            <div class="header-wrapper">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="nav-but-wrap d-flex align-items-center">
+                        <div class="menu-icon hover-target">
+                            <span class="menu-icon__line menu-icon__line-left"></span>
+                            <span class="menu-icon__line"></span>
+                            <span class="menu-icon__line menu-icon__line-right"></span>
+                        </div>
+                    </div>
+                    <!-- volume 
+                    <div class="d-flex align-items-center">
+                        <button id="mutebtn" class="p-2 d-flex align-items-center">
+                            <i class="bx bx-volume-full fs-4"></i>
+                        </button>			
+                    </div>
+					-->
+
+
+                </div>
+
+
+            </div>
+        </header>
+
+        <div class="nav">
+            <div class="nav__content">
+                <ul class="nav__list">
+                    <li class="nav__list-item"><a
+                            href="https://app.uniswap.org/explore/tokens/ethereum/0xTBA"
+                            class="hover-target">Buy $Imagine</a></li>
+                    <li class="nav__list-item"><a
+                            href="https://dexscreener.com/ethereum/0xTBA"
+                            class="hover-target" target="_blank">DexScreener</a></li>
+                    <li class="nav__list-item"><a href="https://t.me/0xTBA"
+                            class="hover-target">Telegram</a></li>
+                    <li class="nav__list-item"><a href="https://x.com/0xTBA" class="hover-target">Twitter</a>
+                    </li>
+                    <li class="nav__list-item"><a
+                            href="https://www.dextools.io/app/en/ether/pair-explorer/0xTBA"
+                            class="hover-target">DexTools</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cursor" id="cursor"></div>
+        <div class="cursor2" id="cursor2"></div>
+        <div class="cursor3" id="cursor3"></div>
+        <!-- navbar -->
+
+        <!-- 
+        <div id="hero">
+            <div class="scrolldown-container">
+                <div class="scrolldown-btn">
+                    <svg version="1.1" id="" xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="50px" height="80px"
+                        viewBox="0 0 50 80" enable-background="new 0 0 50 80" xml:space="preserve">
+                        <path class="first-path" fill="#FFFFFF"
+                            d="M24.752,79.182c-0.397,0-0.752-0.154-1.06-0.463L2.207,57.234c-0.306-0.305-0.458-0.656-0.458-1.057                  s0.152-0.752,0.458-1.059l2.305-2.305c0.309-0.309,0.663-0.461,1.06-0.461c0.398,0,0.752,0.152,1.061,0.461l18.119,18.119                  l18.122-18.119c0.306-0.309,0.657-0.461,1.057-0.461c0.402,0,0.753,0.152,1.059,0.461l2.306,2.305                  c0.308,0.307,0.461,0.658,0.461,1.059s-0.153,0.752-0.461,1.057L25.813,78.719C25.504,79.027,25.15,79.182,24.752,79.182z">
+                        </path>
+                        <path class="second-path" fill="#FFFFFF"
+                            d="M24.752,58.25c-0.397,0-0.752-0.154-1.06-0.463L2.207,36.303c-0.306-0.304-0.458-0.655-0.458-1.057                  c0-0.4,0.152-0.752,0.458-1.058l2.305-2.305c0.309-0.308,0.663-0.461,1.06-0.461c0.398,0,0.752,0.153,1.061,0.461l18.119,18.12                  l18.122-18.12c0.306-0.308,0.657-0.461,1.057-0.461c0.402,0,0.753,0.153,1.059,0.461l2.306,2.305                  c0.308,0.306,0.461,0.657,0.461,1.058c0,0.401-0.153,0.753-0.461,1.057L25.813,57.787C25.504,58.096,25.15,58.25,24.752,58.25z">
+                        </path>
+                    </svg>
+                </div>
+            </div>
+            <video video="" autoplay="" loop="" muted="" webkit-playsinline="" playsinline="" id="video-background"
+                style="z-index:2">
+
+                <source src="media/bgloop.mp4" type="video/mp4">
+
+                <source src="video/bgloop.webm" type="video/webm">
+
+                Your browser does not support the video tag.
+            </video>
+        </div> -->
+
+
+
+
+        <!-- Dragon year -->
+        <section>
+            <div class="container">
+                <div id="dragon" class="row d-flex py-5 mt-5 h-50">
+
+                    <div class="col-12 text-center">
+                        <div class="glitch glitch--3 display-1 mt-3" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center mb-5" style="font-size: 39pt;"> Grok Imagine</h2>
+                        </div>
+
+                        <p class="display-6 text-white"><kbd>$Imagine</kbd></p>
+
+                        <!-- 
+                        <p class="display-6 text-white"> TSDDYY aspires to be the face of <kbd>Solana</kbd></p>
+                        <p class="display-6 text-white">Get ready to witness the birth of a crypto mascot </p>
+						 -->
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-center justify-content-center position-relative">
+                            <img class="img-fluid mt-4" style="border-radius: 165px;" src="/l.png" width="300"
+                                alt="gems">
+                        </div>
+                    </div>
+                    <div class="base mb-5" style="
+                    margin-top: 38px;
+                    /* margin-bottom: 0px; */
+                    display: flex;
+                    margin-bottom: 0px !important;
+                    justify-content: flex-start;
+                    flex-direction: column;
+                ">
+
+                        <a href="https://app.uniswap.org/#/swap?&chain=mainnet&use=v2&outputCurrency=0xTBA"
+                            style="text-decoration: none; color: inherit; cursor: pointer; z-index: 1; position: relative; padding: 5px;">
+                            <span class="mail-info" style="word-break: break-all;">
+                                <span class="mail-text" tooltip-position="bottom">
+                                    Buy $Imagine
+                                </span>
+                            </span>
+                        </a>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Dragon Year -->
+
+        <!-- about -->
+        <section>
+            <div class="container">
+                <div id="history" class="row d-flex py-5 mt-5 h-100">
+                    <div class="col-12 col-lg-6 order-1 order-lg-0">
+                        <div class="d-none d-lg-block align-items-center justify-content-center position-relative">
+
+                            <img class="img-fluid zindex-3 fly position-absolute" style="border-radius: 200px;"
+                                src="/45.png" alt="soly" autoplay loop muted></img>
+                        </div>
+
+                        <div class="flex d-lg-none order-1 align-items-center justify-content-center position-relative">
+                            <img class="img-fluid" style="border-radius: 200px;" src="/45.png" alt="Soly" autoplay=""
+                                loop="" muted=""></img>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                        <div class="glitch glitch--3 display-1" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center" style="font-size:42pt">What Is <br> <br
+                                    class="d-none d-md-block d-lg-none">Imagine?</h2>
+                        </div>
+                        <p class="lead text-center">
+                           Grok Imagine<br><br>
+Elon Musk’s next big move in AI.<br><br>
+
+A new visual layer to xAI’s Grok —
+not just understanding the world,
+but imagining it, creating it, and visualizing it.<br><br>
+
+From concepts to images in seconds,
+Grok Imagine aims to blend intelligence with creativity
+like never before.<br><br>
+
+This isn’t just smart.
+This is visionary AI —
+Grok Imagine is coming.<br><br>
+                        </p>
+
+                        <a href="https://app.uniswap.org/explore/tokens/ethereum/0xTBA"
+                            class="button w-100 d-flex justify-content-center">Buy $Imagine
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- about -->
+
+
+        <!-- roadmap -->
+        <!-- if you are reading this mess, I'm sorry -->
+        <section>
+            <div class="container" style="min-height: auto; margin-bottom: -130px;">
+                <div id="dragon" class="row d-flex py-5 mt-5 h-50">
+
+                    <div class="col-12 text-center">
+                        <div class="glitch glitch--3 display-1 mt-3" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center mb-5">If you dont have any Imagine
+                                , you can buy some!!
+                                <br>
+                            </h2>
+                        </div>
+
+                        <!-- 
+                        <p class="display-6 text-white"> TSDDYY aspires to be the face of <kbd>Solana</kbd></p>
+                        <p class="display-6 text-white">Get ready to witness the birth of a crypto mascot </p>
+						 -->
+                    </div>
+
+                </div>
+            </div>
+            <div class="container">
+                <div id="history" class="row d-flex py-5 mt-5 h-100">
+                    <!-- blank -->
+
+                    <div class="col-12 col-lg-6 order-1 order-lg-0">
+                        <div class="flex d-lg-none order-1 align-items-center justify-content-center position-relative">
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                        <div class="glitch glitch--3 display-1" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center" style="font-size:32pt">Create a Wallet <br
+                                    class="d-none d-md-block d-lg-none"></h2>
+                        </div>
+                        <p class="lead text-left">
+                            Download metamask or your wallet of choice from the app store or google play store for free.
+                            Desktop users, download the google chrome extension by going to metamask.io.
+                        </p>
+
+                    </div>
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                        <div class="glitch glitch--3 display-1" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center" style="font-size:32pt">Get Some ETH <br
+                                    class="d-none d-md-block d-lg-none"></h2>
+                        </div>
+                        <p class="lead text-left">
+                            Have ETH in your wallet to switch to $Imagine
+                            . If you don’t have any ETH, you can buy directly
+                            on metamask, transfer from another wallet, or buy on another exchange and send it to your
+                            wallet.
+                        </p>
+
+                    </div>
+
+
+                    <!-- blank -->
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                    </div>
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                    </div>
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                        <div class="glitch glitch--3 display-1" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center" style="font-size:32pt">Go to Uniswap <br
+                                    class="d-none d-md-block d-lg-none"></h2>
+                        </div>
+                        <p class="lead text-left">
+                            Connect to Uniswap. Go to <span> <a href="https://app.uniswap.org"> app.uniswap.org</a> </span> in google chrome or
+                            on the browser inside your
+                            Metamask app. Connect your wallet. Paste the $Imagine
+                            token address into Uniswap, select RIZZ,
+                            and confirm. When Metamask prompts you for a wallet signature, sign.
+                        </p>
+
+                    </div>
+
+                    <!-- blank -->
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                    </div>
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                    </div>
+
+                    <div class="col-12 col-lg-6 order-0 order-lg-1 mb-5 mb-lg-0">
+                        <div class="glitch glitch--3 display-1" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold text-center" style="font-size:35pt">Switch ETH for $Imagine
+                                <br class="d-none d-md-block d-lg-none">
+                            </h2>
+                        </div>
+                        <p class="lead text-left">
+                            switch ETH for $Imagine
+                            . We have ZERO taxes so you don’t need to worry about buying with a
+                            specific slippage, although you may need to use slippage during times of market volatility.
+                        </p>
+
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- roadmap -->
+
+
+        <!-- tokenomics -->
+        <section class="gradient--1">
+            <div class="container">
+                <div id="history" class="row d-flex py-5 h-100 align-items-center">
+                    <div class="col-12 col-lg-11 mx-lg-auto">
+                        <div class="glitch glitch--3 display-1 text-center" data-scroll="out" data-splitting="">
+                            <h2 class="display-1 fw-bold mb-5">TOKENOMICS</h2>
+                        </div>
+                        <div class="base mb-5">
+                            <span class="mail-info" style="word-break: break-all;">
+                                <span class="mail-text" tooltip="Click to Copy"
+                                    tooltip-position="bottom">0xTBA</span>
+                            </span>
+                        </div>
+                        <h3 class="h4 mb-0 lh-1 text-center">
+                            <span class="d-block mb-2 fs-base fw-normal text-white">Liquidity: 100% Burned
+                            </span>
+                            <span class="d-block mb-2 fs-base fw-normal text-white">TAX: 0/0
+                            </span>
+
+                            <span class="d-block mb-2 fs-base fw-normal text-white">Total Supply: 10,000,000
+                                Imagine</span>
+                        </h3>
+                        <section
+                            style="margin: 0; padding: 0; height: 100vh; display: flex; justify-content: center; align-items: center; margin-top: 10%;">
+
+                            <div style="text-align: center;">
+                                <blockquote class="twitter-tweet">
+                                    <p lang="en" dir="ltr">Grok Imagine is super fun 😎
+                                        <a href="https://t.co/HEUgySZHoX">https://t.co/HEUgySZHoX</a>
+                                    </p>&mdash; Elon Musk (@elonmusk)
+                                    <a
+                                        href="https://twitter.com/elonmusk/status/1950590957424111902?ref_src=twsrc%5Etfw">July
+                                        30, 2025</a>
+                                </blockquote>
+                            </div>
+
+                            <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+                        </section>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- tokenomics -->
+
+
+
+        <!-- CHART
+
+        <section>
+            <div class="container">
+                <section class="cards row my-5 mx-auto justify-content-center">
+                    <div class="glitch glitch--3 display-1 text-center" data-scroll="out" data-splitting="">
+                        <h2 class="display-1 fw-bold mb-5">CHART</h2>
+                    </div>
+
+
+                    <style>
+                        #dexscreener-embed {
+                            position: relative;
+                            width: 100%;
+                            padding-bottom: 125%;
+                        }
+
+                        @media(min-width:1400px) {
+                            #dexscreener-embed {
+                                padding-bottom: 65%;
+                            }
+                        }
+
+                        #dexscreener-embed iframe {
+                            position: absolute;
+                            width: 100%;
+                            height: 100%;
+                            top: 0;
+                            left: 0;
+                            border: 0;
+                        }
+                    </style>
+                    <div id="dexscreener-embed"><iframe id="dextswap-aggregator-widget" title="DEXTswap Aggregator"
+                            width="400" height="420"
+                            src="https://www.dextools.io/widget-aggregator/en/swap/eth/0x582dd5e7c8af79d45a96de4af5d1152a061abb50"></iframe>
+                    </div>
+
+                </section>
+            </div>
+        </section> -->
+
+
+        <!-- CHART -->
+
+
+        <!-- Gallery -->
+        <!-- <section>
+            <div class="container">
+                <section class="cards row my-5 mx-auto justify-content-center">
+                    <div class="glitch glitch--3 display-1 text-center" data-scroll="out" data-splitting="">
+                        <h2 class="display-1 fw-bold mb-5">GALLERY</h2>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/1.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz"
+                            style="background-image:url('/2.jpg');background-position: right; pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/3.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/5.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/6.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/7.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/8.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/9.jpeg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/9.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz"
+                            style="background-image:url('https://m.media-amazon.com/images/I/51PHRbUkyIL._AC_SL1000_.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url(/10.webp);pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/16.jpg'); pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/12.webp');pointer-events:none">
+                        </span>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/4.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <span class="card cardz" style="background-image:url('/11.jpg');pointer-events:none">
+                        </span>
+                    </div>
+
+                </section>
+            </div>
+        </section>
+        <div
+            style="display: flex; justify-content: center; align-items: center; height: 80vh; margin: 0; z-index: 99; position: relative;">
+            <iframe width="400" height="460" frameborder="0"
+                allow="clipboard-read *; clipboard-write *; web-share *; accelerometer *; autoplay *; camera *; gyroscope *; payment *; geolocation *"
+                src="https://flooz.xyz/embed/trade?swapDisabled=false&swapNetwork=eth&swapLockToToken=true&onRampDisabled=false&onRampNetwork=eth&onRampAsDefault=false&onRampTokenAddress=0x582dD5e7C8AF79d45a96dE4af5D1152a061aBb50&onRampLockToken=true&network=eth&lightMode=false&backgroundColor=transparent&miniApp=false&miniappIntent=swap"></iframe>
+        </div> -->
+
+
+
+        <!-- links -->
+        <section>
+            <div class="container">
+                <section class="cards row my-5 mx-auto justify-content-center">
+                    <div class="glitch glitch--3 display-1 text-center" data-scroll="out" data-splitting="">
+                        <h2 class="display-1 fw-bold mb-5">USEFUL LINKS</h2>
+                    </div>
+
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <a href="https://x.com/0xTBA">
+                            <span class="card cardz twitter animated">
+                                <h3 class="text-white txt h-100">TWITTER</h3>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <a href="https://t.me/0xTBA">
+                            <span class="card cardz telegram animated">
+                                <h3 class="text-white txt h-100">TELEGRAM</h3>
+                            </span>
+                        </a>
+                    </div>
+                    <div class="col-12 col-lg-4 d-flex justify-content-center">
+                        <a href="https://dexscreener.com/ethereum/0xTBA">
+                            <span class="card cardz gecko animated">
+                                <h3 class="text-white txt h-100">DexScreener</h3>
+                            </span>
+                        </a>
+                    </div>
+
+                </section>
+            </div>
+        </section>
+
+        <!-- links -->
+
+        <!-- footer -->
+        <footer>
+            <div class="container-fluid text-center">
+                <ul class="list-inline py-5">
+                    <li class="list-inline-item text-secondary">© Imagine 2025</li>
+                </ul>
+            </div>
+        </footer>
+        <!-- footer -->
+
+    </div>
+
+
+    <!-- scripts -->
+    <script data-cfasync="false" src="js/email-decode.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js" crossorigin="anonymous"></script>
+    <script src="js/bootstrap.min.js" crossorigin="anonymous"></script>
+    <script src="js/splitting.js"></script>
+    <!-- scripts -->
+
+    <script defer="">
+        var audio, mutebtn;
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const intro = document.querySelector('.intro');
+            const container = document.getElementById('main');
+            const gotoButton = document.querySelector('.goto');
+
+            gotoButton.addEventListener('click', function () {
+                console.log('Button clicked!');
+                intro.style.display = 'none';
+                container.style.display = 'block';
+
+                // Start audio playback when the button is clicked
+                audio.play();
+            });
+
+        });
+
+
+        function initAudioPlayer() {
+            mutebtn = document.getElementById("mutebtn");
+
+            // Initialize the audio object
+            audio = new Audio("sound/skibidi.ogg");
+            audio.loop = true;
+
+            // Add Event Handling
+            mutebtn.addEventListener("click", toggleMute);
+
+            // Function to toggle mute/unmute
+            function toggleMute() {
+                audio.muted = !audio.muted;
+                updateMuteButton();
+            }
+
+            // Function to update mute button icon
+            function updateMuteButton() {
+                if (audio.muted) {
+                    mutebtn.innerHTML = "<i class='bx bxs-volume-mute fs-4'></i>";
+                } else {
+                    mutebtn.innerHTML = "<i class='bx bxs-volume-full fs-4'></i>";
+                }
+            }
+        }
+
+        window.addEventListener("load", initAudioPlayer);
+    </script>
+
+    <!-- menu -->
+    <script>
+
+
+        /* Please ❤ this if you like it! */
+
+
+        (function ($) {
+            "use strict";
+
+            //Page cursors
+
+            document.getElementsByTagName("body")[0].addEventListener("mousemove", function (n) {
+                t.style.left = n.clientX + "px",
+                    t.style.top = n.clientY + "px",
+                    e.style.left = n.clientX + "px",
+                    e.style.top = n.clientY + "px",
+                    i.style.left = n.clientX + "px",
+                    i.style.top = n.clientY + "px"
+            });
+            var t = document.getElementById("cursor"),
+                e = document.getElementById("cursor2"),
+                i = document.getElementById("cursor3");
+            function n(t) {
+                e.classList.add("hover"), i.classList.add("hover")
+            }
+            function s(t) {
+                e.classList.remove("hover"), i.classList.remove("hover")
+            }
+            s();
+            for (var r = document.querySelectorAll(".hover-target"), a = r.length - 1; a >= 0; a--) {
+                o(r[a])
+            }
+            function o(t) {
+                t.addEventListener("mouseover", n), t.addEventListener("mouseout", s)
+            }
+
+            //Navigation
+
+            var app = function () {
+                var body = undefined;
+                var menu = undefined;
+                var menuItems = undefined;
+                var init = function init() {
+                    body = document.querySelector('body');
+                    menu = document.querySelector('.menu-icon');
+                    menuItems = document.querySelectorAll('.nav__list-item');
+                    applyListeners();
+                };
+                var applyListeners = function applyListeners() {
+                    menu.addEventListener('click', function () {
+                        return toggleClass(body, 'nav-active');
+                    });
+                };
+                var toggleClass = function toggleClass(element, stringClass) {
+                    if (element.classList.contains(stringClass)) element.classList.remove(stringClass); else element.classList.add(stringClass);
+                };
+                init();
+            }();
+
+
+            //Switch light/dark
+
+            $("#switch").on('click', function () {
+                if ($("body").hasClass("light")) {
+                    $("body").removeClass("light");
+                    $("#switch").removeClass("switched");
+                }
+                else {
+                    $("body").addClass("light");
+                    $("#switch").addClass("switched");
+                }
+            });
+
+        })(jQuery); 
+    </script>
+
+    <script>
+        const { Splitting } = window;
+        Splitting();
+        window.ScrollOut({
+            scrollingElement: '.container',
+            targets: '.text'
+        });
+    </script>
+
+    <script>
+        var x;
+        var $cards = $(".card");
+        var $style = $(".hover");
+
+        $cards
+            .on("mousemove touchmove", function (e) {
+                // normalise touch/mouse
+                var pos = [e.offsetX, e.offsetY];
+                e.preventDefault();
+                if (e.type === "touchmove") {
+                    pos = [e.touches[0].clientX, e.touches[0].clientY];
+                }
+                var $card = $(this);
+                // math for mouse position
+                var l = pos[0];
+                var t = pos[1];
+                var h = $card.height();
+                var w = $card.width();
+                var px = Math.abs(Math.floor(100 / w * l) - 100);
+                var py = Math.abs(Math.floor(100 / h * t) - 100);
+                var pa = (50 - px) + (50 - py);
+                // math for gradient / background positions
+                var lp = (50 + (px - 50) / 1.5);
+                var tp = (50 + (py - 50) / 1.5);
+                var px_spark = (50 + (px - 50) / 7);
+                var py_spark = (50 + (py - 50) / 7);
+                var p_opc = 20 + (Math.abs(pa) * 1.5);
+                var ty = ((tp - 50) / 2) * -1;
+                var tx = ((lp - 50) / 1.5) * .5;
+                // css to apply for active card
+                var grad_pos = `background-position: ${lp}% ${tp}%;`
+                var sprk_pos = `background-position: ${px_spark}% ${py_spark}%;`
+                var opc = `opacity: ${p_opc / 100};`
+                var tf = `transform: rotateX(${ty}deg) rotateY(${tx}deg)`
+                // need to use a <style> tag for psuedo elements
+                var style = `
+      .card:hover:before { ${grad_pos} }  /* gradient */
+      .card:hover:after { ${sprk_pos} ${opc} }   /* sparkles */ 
+    `
+                // set / apply css class and style
+                $cards.removeClass("active");
+                $card.removeClass("animated");
+                $card.attr("style", tf);
+                $style.html(style);
+                if (e.type === "touchmove") {
+                    return false;
+                }
+                clearTimeout(x);
+            }).on("mouseout touchend touchcancel", function () {
+                // remove css, apply custom animation on end
+                var $card = $(this);
+                $style.html("");
+                $card.removeAttr("style");
+                x = setTimeout(function () {
+                    $card.addClass("animated");
+                }, 2500);
+            });
+    </script>
+
+    <script>
+        const copyMailId = document.querySelectorAll('.mail-text');
+
+        copyMailId.forEach(copyText => {
+            copyText.addEventListener('click', () => {
+                const selection = window.getSelection();
+                const range = document.createRange();
+                range.selectNodeContents(copyText);
+                selection.removeAllRanges();
+                selection.addRange(range);
+
+                try {
+                    document.execCommand('copy');
+                    selection.removeAllRanges();
+
+                    const mailId = copyText.textContent;
+                    copyText.textContent = 'CA copied to your clipboard!';
+                    copyText.classList.add('success');
+
+                    setTimeout(() => {
+                        copyText.textContent = mailId;
+                        copyText.classList.remove('success');
+                    }, 1000);
+                } catch (e) {
+                    copyText.textContent = 'Couldn\'t copy, hit Ctrl+C!';
+                    copyText.classList.add('error');
+
+                    setTimeout(() => {
+                        errorMsg.classList.remove('show');
+                    }, 1200);
+                }
+            });
+        });
+    </script>
+
+    <script src="js/fireflies.js"></script>
+
+
+</body>
+
+</html>
